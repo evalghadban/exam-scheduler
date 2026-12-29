@@ -2,6 +2,8 @@
 
 A C++17 application that builds a conflict-free university exam timetable using graph coloring. It has a console interface and a Windows desktop GUI built with Dear ImGui.
 
+![Generated timetable](screenshots/timetable.png)
+
 ## The problem
 
 Two exams cannot be held at the same time if any student takes both. The goal is to schedule every exam while using as few time slots as possible.
@@ -29,6 +31,16 @@ Total time slots needed: 4 (exam period has 50)
 
 Four slots is the minimum possible for this data, because four of the exams all conflict with each other.
 
+## Screenshots
+
+**Conflict report:** which exams share students, and who they are.
+
+![Conflict report](screenshots/conflicts.png)
+
+**Comparison with the official timetable:** 4 slots against 6.
+
+![Comparison with the official timetable](screenshots/comparison.png)
+
 ## Features
 
 - Add, edit and delete students, courses and exams
@@ -49,7 +61,14 @@ g++ -std=c++17 main.cpp -o exam_scheduler
 ./exam_scheduler
 ```
 
-**GUI** (Windows, MinGW-w64):
+**GUI with Visual Studio** (in the Developer PowerShell terminal):
+
+```
+cl /std:c++17 /EHsc /O2 /DNOMINMAX /D_HAS_STD_BYTE=0 /Iimgui gui.cpp imgui\*.cpp /Fe:exam_scheduler_gui.exe /link d3d11.lib user32.lib gdi32.lib
+.\exam_scheduler_gui.exe
+```
+
+**GUI with MinGW-w64:**
 
 ```
 .\build_gui.bat
