@@ -6,7 +6,17 @@ A C++17 application that builds a conflict-free university exam timetable using 
 
 ## The problem
 
-Two exams cannot be held at the same time if any student takes both. The goal is to schedule every exam while using as few time slots as possible.
+At the end of every semester, a university has to give each course a final exam time. The difficulty is that students take different combinations of courses. If two exams are held at the same time and even one student takes both, that student cannot attend one of them. This is called a **conflict**.
+
+For example, in the sample data, Nour takes both Operating Systems (COE414) and Database Systems (COE418), so those two exams can never share a time slot. Operating Systems and Machine Learning (COE546) have no students in common, so they can run at the same time.
+
+Giving every exam its own slot would avoid all conflicts, but it would make the exam period longer than necessary. A good timetable has to:
+
+1. Never place two exams with a shared student in the same slot
+2. Use as few time slots as possible
+3. Fit within the exam period (10 days with 5 slots a day, so 50 slots)
+
+Doing this by hand gets difficult quickly, because every pair of exams has to be checked. With 6 exams there are only 15 pairs, but with 100 exams there are 4,950. This program checks the pairs and builds the timetable automatically.
 
 ## How it works
 
@@ -93,7 +103,9 @@ cl /std:c++17 /EHsc /O2 /DNOMINMAX /D_HAS_STD_BYTE=0 /Iimgui gui.cpp imgui\*.cpp
 
 ## About this project
 
-Built as a university course project by Eva along with teammates. The team set the requirements, design constraints and changes, and the code was written with the help of an AI coding assistant (Claude Code). Student names other than Eva's are made up.
+
+I built this with my teammates for a university C++ course. We wanted to solve a problem every student knows: exam clashes. We defined the requirements, chose the design rules and refined how the scheduler should behave, using Claude Code as an AI coding assistant to write the code.
+The student names in the sample data are made up, except mine.
 
 ## Libraries
 
