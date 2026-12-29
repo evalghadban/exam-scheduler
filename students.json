@@ -1,0 +1,76 @@
+[
+    {
+        "courses": [
+            "COE324",
+            "COE415B",
+            "COE418",
+            "COE423",
+            "COE493",
+            "COE546",
+            "ELE537"
+        ],
+        "id": 1,
+        "name": "Sara Nassar"
+    },
+    {
+        "courses": [
+            "COE324",
+            "COE415B",
+            "COE418",
+            "COE423",
+            "COE493",
+            "COE546",
+            "ELE537"
+        ],
+        "id": 2,
+        "name": "Eva"
+    },
+    {
+        "courses": [
+            "COE324",
+            "COE414",
+            "COE415B",
+            "COE418",
+            "ELE442",
+            "ELE443",
+            "ELE537",
+            "COE547"
+        ],
+        "id": 3,
+        "name": "Nour Aoun"
+    },
+    {
+        "courses": [
+            "COE414",
+            "COE423",
+            "COE493"
+        ],
+        "id": 4,
+        "name": "Karim Saleh"
+    },
+    {
+        "courses": [
+            "COE546",
+            "ELE442",
+            "ELE443"
+        ],
+        "id": 5,
+        "name": "Lina Haddad"
+    },
+    {
+        "courses": [
+            "COE418",
+            "COE547"
+        ],
+        "id": 6,
+        "name": "Maya Fares"
+    },
+    {
+        "courses": [
+            "ELE537",
+            "COE324"
+        ],
+        "id": 7,
+        "name": "Jad Khoury"
+    }
+]

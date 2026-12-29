@@ -1,0 +1,32 @@
+[
+    {
+        "courseCode": "COE414",
+        "id": 1,
+        "officialSlot": "Fri 11-Dec 14:45-16:45"
+    },
+    {
+        "courseCode": "COE418",
+        "id": 2,
+        "officialSlot": "Tue 15-Dec 17:00-19:00"
+    },
+    {
+        "courseCode": "COE423",
+        "id": 3,
+        "officialSlot": "Thu 17-Dec 12:30-14:30"
+    },
+    {
+        "courseCode": "COE546",
+        "id": 4,
+        "officialSlot": "Wed 09-Dec 17:00-19:00"
+    },
+    {
+        "courseCode": "ELE442",
+        "id": 5,
+        "officialSlot": "Tue 08-Dec 08:00-10:00"
+    },
+    {
+        "courseCode": "ELE537",
+        "id": 6,
+        "officialSlot": "Thu 17-Dec 14:45-16:45"
+    }
+]
